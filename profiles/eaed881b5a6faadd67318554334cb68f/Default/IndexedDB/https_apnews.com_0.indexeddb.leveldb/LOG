@@ -1,0 +1,6 @@
+2025/08/26-05:55:52.790 7a80 Creating DB Z:\ytgm\profiles\eaed881b5a6faadd67318554334cb68f\Default\IndexedDB\https_apnews.com_0.indexeddb.leveldb since it was missing.
+2025/08/26-05:55:52.851 7a80 Reusing MANIFEST Z:\ytgm\profiles\eaed881b5a6faadd67318554334cb68f\Default\IndexedDB\https_apnews.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/26-05:55:55.094 4cb4 Level-0 table #5: started
+2025/08/26-05:55:55.122 4cb4 Level-0 table #5: 11007 bytes OK
+2025/08/26-05:55:55.131 4cb4 Delete type=0 #3
+2025/08/26-05:55:55.138 4cb4 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)

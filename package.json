@@ -1,0 +1,66 @@
+{
+  "name": "gmail-creator-automation",
+  "version": "1.0.0",
+  "description": "Automated Gmail account creation system for internet cafes with no phone verification",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "auto-start": "node start.js",
+    "cli": "node src/cli.js",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "test": "jest",
+    "create-accounts": "node src/cli.js",
+    "verify-app": "node test-app-verification.js",
+    "verify-quick": "node test-app-verification.js --skip-slow --skip-e2e",
+    "verify-core": "node tests/core-engine-tests.js",
+    "verify-managers": "node tests/manager-tests.js",
+    "verify-security": "node tests/security-tests.js",
+    "test-system": "node test-system.js",
+
+    "test-implementation": "node test-implementation.js"
+  },
+  "keywords": ["gmail", "automation", "accounts", "internet-cafe"],
+  "author": "Internet Cafe Automation",
+  "license": "MIT",
+  "dependencies": {
+    "electron": "^26.2.1",
+    "puppeteer": "^21.1.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-extra-plugin-user-preferences": "^2.4.1",
+    "csv-writer": "^1.6.0",
+    "csv-parser": "^3.0.0",
+    "axios": "^1.5.0",
+    "fs-extra": "^11.1.1",
+    "winston": "^3.10.0",
+    "dotenv": "^16.3.1",
+    "node-cron": "^3.0.2",
+    "ua-parser-js": "^1.0.35",
+    "playwright": "^1.37.1",
+    "playwright-extra": "^4.3.6",
+    "2captcha": "^2.1.0",
+    "delay": "^5.0.0",
+    "random-useragent": "^0.5.0",
+    "proxy-chain": "^2.1.0"
+  },
+  "devDependencies": {
+    "electron-builder": "^24.6.4",
+    "jest": "^29.6.4",
+    "nodemon": "^3.0.1"
+  },
+  "build": {
+    "appId": "com.internetcafe.gmailcreator",
+    "productName": "Gmail Creator",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "node_modules/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

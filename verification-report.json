@@ -1,0 +1,4809 @@
+{
+  "metadata": {
+    "testSuiteVersion": "1.0.0",
+    "applicationVersion": "1.0.0",
+    "generatedAt": "2025-08-26T02:46:22.563Z",
+    "duration": 31103.8111,
+    "systemInfo": {
+      "platform": "win32",
+      "arch": "x64",
+      "nodeVersion": "v22.0.0",
+      "totalMemory": 33217773568,
+      "freeMemory": 16402112512,
+      "cpus": 8,
+      "timestamp": "2025-08-26T02:45:51.448Z"
+    }
+  },
+  "summary": {
+    "totalTests": 726,
+    "passedTests": 699,
+    "failedTests": 27,
+    "skippedTests": 0,
+    "successRate": 96.28,
+    "overallStatus": "FAIL",
+    "readyForProduction": false
+  },
+  "categories": {
+    "Core Engine": {
+      "passed": 62,
+      "failed": 0,
+      "skipped": 0,
+      "errors": [],
+      "warnings": [
+        {
+          "component": "Engine initialization",
+          "message": "May require VPN setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible",
+          "timestamp": "2025-08-26T02:46:14.868Z"
+        }
+      ],
+      "duration": 23475.7714,
+      "tests": [
+        {
+          "name": "Configuration object loaded",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.549Z"
+        },
+        {
+          "name": "Configuration is valid object",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.550Z"
+        },
+        {
+          "name": "Required config key: targetAccountCount",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.550Z"
+        },
+        {
+          "name": "Required config key: batchSize",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.551Z"
+        },
+        {
+          "name": "Required config key: delayBetweenAccounts",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.551Z"
+        },
+        {
+          "name": "Required config key: output.csvPath",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.551Z"
+        },
+        {
+          "name": "Required config key: vpn.provider",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.551Z"
+        },
+        {
+          "name": "Configuration validation passes",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.551Z"
+        },
+        {
+          "name": "Target count meets minimum requirement (2000)",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.551Z"
+        },
+        {
+          "name": "Output directory created",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:45:51.566Z"
+        },
+        {
+          "name": "Configuration environment check",
+          "passed": true,
+          "details": "Running in production mode",
+          "timestamp": "2025-08-26T02:45:51.567Z"
+        },
+        {
+          "name": "Logger initialized successfully",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.409Z"
+        },
+        {
+          "name": "Logger has info method",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.409Z"
+        },
+        {
+          "name": "Logger has error method",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.409Z"
+        },
+        {
+          "name": "Gmail Creator engine loads",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.415Z"
+        },
+        {
+          "name": "Dependency: electron",
+          "passed": true,
+          "details": "Available",
+          "timestamp": "2025-08-26T02:46:11.423Z"
+        },
+        {
+          "name": "Dependency: puppeteer",
+          "passed": true,
+          "details": "Available",
+          "timestamp": "2025-08-26T02:46:11.427Z"
+        },
+        {
+          "name": "Dependency: csv-writer",
+          "passed": true,
+          "details": "Available",
+          "timestamp": "2025-08-26T02:46:11.434Z"
+        },
+        {
+          "name": "Dependency: winston",
+          "passed": true,
+          "details": "Available",
+          "timestamp": "2025-08-26T02:46:11.441Z"
+        },
+        {
+          "name": "Dependency: fs-extra",
+          "passed": true,
+          "details": "Available",
+          "timestamp": "2025-08-26T02:46:11.445Z"
+        },
+        {
+          "name": "Gmail Creator engine instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.450Z"
+        },
+        {
+          "name": "Method exists: initialize",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.450Z"
+        },
+        {
+          "name": "Method exists: createAccounts",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.450Z"
+        },
+        {
+          "name": "Method exists: stop",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.450Z"
+        },
+        {
+          "name": "Method exists: cleanup",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.450Z"
+        },
+        {
+          "name": "Method exists: getStats",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.450Z"
+        },
+        {
+          "name": "Method exists: exportToCSV",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:11.451Z"
+        },
+        {
+          "name": "Stats object returned",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.869Z"
+        },
+        {
+          "name": "Engine has access to configuration",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.869Z"
+        },
+        {
+          "name": "Engine has access to logger",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.869Z"
+        },
+        {
+          "name": "Electron modules",
+          "passed": true,
+          "details": "Available",
+          "timestamp": "2025-08-26T02:46:14.871Z"
+        },
+        {
+          "name": "BrowserWindow usage found",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.875Z"
+        },
+        {
+          "name": "IPC main setup found",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.875Z"
+        },
+        {
+          "name": "Window creation method exists",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.876Z"
+        },
+        {
+          "name": "Web preferences configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.876Z"
+        },
+        {
+          "name": "Node integration configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.877Z"
+        },
+        {
+          "name": "UI file reference found",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.877Z"
+        },
+        {
+          "name": "UI file exists",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.879Z"
+        },
+        {
+          "name": "IPC handler registered: get-config",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.881Z"
+        },
+        {
+          "name": "IPC handler registered: update-config",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.881Z"
+        },
+        {
+          "name": "IPC handler registered: start-creation",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.881Z"
+        },
+        {
+          "name": "IPC handler registered: stop-creation",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.882Z"
+        },
+        {
+          "name": "IPC handler registered: get-status",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.882Z"
+        },
+        {
+          "name": "IPC handler registered: export-csv",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.882Z"
+        },
+        {
+          "name": "IPC handler registered: test-vpn",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.882Z"
+        },
+        {
+          "name": "IPC handlers properly registered",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.882Z"
+        },
+        {
+          "name": "Async handler structure",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.882Z"
+        },
+        {
+          "name": "Error handling implemented",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.883Z"
+        },
+        {
+          "name": "Consistent response format",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.883Z"
+        },
+        {
+          "name": "Error response format",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.883Z"
+        },
+        {
+          "name": "Directory exists: .",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.897Z"
+        },
+        {
+          "name": "Directory exists: logs",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.898Z"
+        },
+        {
+          "name": "Directory exists: profiles",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.899Z"
+        },
+        {
+          "name": "Directory exists: temp",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.900Z"
+        },
+        {
+          "name": "Directory write permissions",
+          "passed": true,
+          "details": "Write access confirmed",
+          "timestamp": "2025-08-26T02:46:14.917Z"
+        },
+        {
+          "name": "Log directory",
+          "passed": true,
+          "details": "2 existing log files",
+          "timestamp": "2025-08-26T02:46:14.918Z"
+        },
+        {
+          "name": "Signal handling implemented",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.923Z"
+        },
+        {
+          "name": "Graceful shutdown logic",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.924Z"
+        },
+        {
+          "name": "Cleanup procedures defined",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.924Z"
+        },
+        {
+          "name": "Stop functionality implemented",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.924Z"
+        },
+        {
+          "name": "Export on shutdown implemented",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.924Z"
+        },
+        {
+          "name": "Argument parsing implemented",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.926Z"
+        },
+        {
+          "name": "CLI command supported: --setup-vpn",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.927Z"
+        },
+        {
+          "name": "CLI command supported: --test-vpn",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.927Z"
+        },
+        {
+          "name": "CLI command supported: --install-vpn",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.927Z"
+        },
+        {
+          "name": "CLI command supported: --count=",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.927Z"
+        },
+        {
+          "name": "CLI command supported: --auto-confirm",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.927Z"
+        },
+        {
+          "name": "Progress display implemented",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.928Z"
+        },
+        {
+          "name": "Percentage calculation",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.928Z"
+        },
+        {
+          "name": "CLI mode detection",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.929Z"
+        },
+        {
+          "name": "User feedback implemented",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.929Z"
+        }
+      ]
+    },
+    "Manager Components": {
+      "passed": 55,
+      "failed": 11,
+      "skipped": 0,
+      "errors": [
+        {
+          "component": "VPN Manager",
+          "error": "Assertion failed: Method exists: connect",
+          "stack": "Error: Assertion failed: Method exists: connect\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testVPNManager (Z:\\ytgm\\tests\\manager-tests.js:78:14)\n    at ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:36:18)\n    at ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:42)\n    at ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:18)",
+          "timestamp": "2025-08-26T02:46:14.942Z"
+        },
+        {
+          "component": "Profile Manager",
+          "error": "Assertion failed: WebRTC configuration present",
+          "stack": "Error: Assertion failed: WebRTC configuration present\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testProfileManager (Z:\\ytgm\\tests\\manager-tests.js:161:12)\n    at async ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:37:7)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:7)",
+          "timestamp": "2025-08-26T02:46:15.036Z"
+        },
+        {
+          "component": "CSV Exporter",
+          "error": "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+          "stack": "Error: EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+          "timestamp": "2025-08-26T02:46:15.085Z"
+        },
+        {
+          "component": "Credential Manager",
+          "error": "Assertion failed: Method exists: retrieveCredentials",
+          "stack": "Error: Assertion failed: Method exists: retrieveCredentials\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testCredentialManager (Z:\\ytgm\\tests\\manager-tests.js:357:14)\n    at ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:40:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:7)",
+          "timestamp": "2025-08-26T02:46:15.089Z"
+        },
+        {
+          "component": "Progress Monitor",
+          "error": "Assertion failed: Percentage calculated correctly (2/100)",
+          "stack": "Error: Assertion failed: Percentage calculated correctly (2/100)\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testProgressMonitor (Z:\\ytgm\\tests\\manager-tests.js:441:12)\n    at ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:41:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:7)",
+          "timestamp": "2025-08-26T02:46:15.098Z"
+        },
+        {
+          "component": "Error Handler",
+          "error": "Assertion failed: Browser error categorized correctly",
+          "stack": "Error: Assertion failed: Browser error categorized correctly\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testErrorHandler (Z:\\ytgm\\tests\\manager-tests.js:490:12)\n    at ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:42:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:7)",
+          "timestamp": "2025-08-26T02:46:15.106Z"
+        }
+      ],
+      "warnings": [],
+      "duration": 175.27750000000015,
+      "tests": [
+        {
+          "name": "VPN Manager instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.938Z"
+        },
+        {
+          "name": "Method exists: initialize",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.940Z"
+        },
+        {
+          "name": "Method exists: connect",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.940Z"
+        },
+        {
+          "name": "Profile Manager instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:14.949Z"
+        },
+        {
+          "name": "Profile Manager initialization",
+          "passed": true,
+          "details": "Initialized successfully",
+          "timestamp": "2025-08-26T02:46:14.985Z"
+        },
+        {
+          "name": "Profile created",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.008Z"
+        },
+        {
+          "name": "Profile has unique ID",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.008Z"
+        },
+        {
+          "name": "Profile has user agent",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.008Z"
+        },
+        {
+          "name": "Profile has viewport configuration",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.009Z"
+        },
+        {
+          "name": "User agent format is valid",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.009Z"
+        },
+        {
+          "name": "User agent is realistic browser",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.009Z"
+        },
+        {
+          "name": "Viewport width is positive",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.009Z"
+        },
+        {
+          "name": "Viewport height is positive",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.010Z"
+        },
+        {
+          "name": "Viewport width meets minimum",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.010Z"
+        },
+        {
+          "name": "Viewport height meets minimum",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.010Z"
+        },
+        {
+          "name": "Profile IDs are unique",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.034Z"
+        },
+        {
+          "name": "User agents are varied",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.035Z"
+        },
+        {
+          "name": "WebRTC configuration present",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.035Z"
+        },
+        {
+          "name": "Account Generator instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.044Z"
+        },
+        {
+          "name": "Account data generated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.045Z"
+        },
+        {
+          "name": "Email generated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.046Z"
+        },
+        {
+          "name": "Password generated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.046Z"
+        },
+        {
+          "name": "First name generated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.046Z"
+        },
+        {
+          "name": "Last name generated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.046Z"
+        },
+        {
+          "name": "Birth date generated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.046Z"
+        },
+        {
+          "name": "Email has Gmail domain",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.046Z"
+        },
+        {
+          "name": "Email has reasonable length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.047Z"
+        },
+        {
+          "name": "Email format is valid",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.047Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.047Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.047Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.047Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.047Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.047Z"
+        },
+        {
+          "name": "First name has reasonable length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.048Z"
+        },
+        {
+          "name": "Last name has reasonable length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.048Z"
+        },
+        {
+          "name": "First name contains only letters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.048Z"
+        },
+        {
+          "name": "Last name contains only letters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.048Z"
+        },
+        {
+          "name": "Birth year present",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.048Z"
+        },
+        {
+          "name": "Birth month present",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.048Z"
+        },
+        {
+          "name": "Birth day present",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.048Z"
+        },
+        {
+          "name": "Birth year is realistic",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.049Z"
+        },
+        {
+          "name": "Birth month is valid",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.049Z"
+        },
+        {
+          "name": "Birth day is valid",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.049Z"
+        },
+        {
+          "name": "Batch generation produces correct count",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.051Z"
+        },
+        {
+          "name": "Generated emails are unique",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.051Z"
+        },
+        {
+          "name": "Generated passwords are unique",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.052Z"
+        },
+        {
+          "name": "All names have reasonable length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.052Z"
+        },
+        {
+          "name": "CSV Exporter instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.059Z"
+        },
+        {
+          "name": "Credential Manager instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.089Z"
+        },
+        {
+          "name": "Method exists: storeCredentials",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.089Z"
+        },
+        {
+          "name": "Method exists: retrieveCredentials",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.089Z"
+        },
+        {
+          "name": "Progress Monitor instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.095Z"
+        },
+        {
+          "name": "Session started",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.096Z"
+        },
+        {
+          "name": "Target count set",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.096Z"
+        },
+        {
+          "name": "Start time recorded",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.097Z"
+        },
+        {
+          "name": "Success count updated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.097Z"
+        },
+        {
+          "name": "Failure count updated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.098Z"
+        },
+        {
+          "name": "Percentage calculated correctly (2/100)",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.098Z"
+        },
+        {
+          "name": "Error Handler instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.103Z"
+        },
+        {
+          "name": "VPN error categorized correctly",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.106Z"
+        },
+        {
+          "name": "Browser error categorized correctly",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.106Z"
+        }
+      ]
+    },
+    "Integration": {
+      "passed": 33,
+      "failed": 8,
+      "skipped": 0,
+      "errors": [
+        {
+          "component": "File System Integration",
+          "error": "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+          "stack": "Error: EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+          "timestamp": "2025-08-26T02:46:15.225Z"
+        },
+        {
+          "component": "IPC Communication",
+          "error": "Assertion failed: UI-IPC integration",
+          "stack": "Error: Assertion failed: UI-IPC integration\n    at IntegrationTests.assert (Z:\\ytgm\\tests\\integration-tests.js:528:13)\n    at IntegrationTests.testIPCCommunication (Z:\\ytgm\\tests\\integration-tests.js:250:14)\n    at async IntegrationTests.runAllTests (Z:\\ytgm\\tests\\integration-tests.js:36:7)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:85:7)",
+          "timestamp": "2025-08-26T02:46:15.238Z"
+        },
+        {
+          "component": "Configuration Integration",
+          "error": "Assertion failed: Logger configured from config",
+          "stack": "Error: Assertion failed: Logger configured from config\n    at IntegrationTests.assert (Z:\\ytgm\\tests\\integration-tests.js:528:13)\n    at IntegrationTests.testConfigurationIntegration (Z:\\ytgm\\tests\\integration-tests.js:370:12)\n    at async IntegrationTests.runAllTests (Z:\\ytgm\\tests\\integration-tests.js:38:7)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:85:7)",
+          "timestamp": "2025-08-26T02:46:18.626Z"
+        },
+        {
+          "component": "Data Flow Integration",
+          "error": "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+          "stack": "Error: EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+          "timestamp": "2025-08-26T02:46:18.657Z"
+        },
+        {
+          "component": "Error Propagation",
+          "error": "Assertion failed: VPN error correctly categorized",
+          "stack": "Error: Assertion failed: VPN error correctly categorized\n    at IntegrationTests.assert (Z:\\ytgm\\tests\\integration-tests.js:528:13)\n    at IntegrationTests.testErrorPropagation (Z:\\ytgm\\tests\\integration-tests.js:467:12)\n    at IntegrationTests.runAllTests (Z:\\ytgm\\tests\\integration-tests.js:40:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:85:7)",
+          "timestamp": "2025-08-26T02:46:18.661Z"
+        }
+      ],
+      "warnings": [
+        {
+          "component": "Geographic alignment",
+          "message": "VPN location data not available for alignment test",
+          "timestamp": "2025-08-26T02:46:15.179Z"
+        },
+        {
+          "component": "Engine initialization",
+          "message": "May require full setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible",
+          "timestamp": "2025-08-26T02:46:18.599Z"
+        }
+      ],
+      "duration": 3552.1863999999987,
+      "tests": [
+        {
+          "name": "VPN and Profile managers instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.114Z"
+        },
+        {
+          "name": "Profile manager initialization",
+          "passed": true,
+          "details": "Ready for VPN integration",
+          "timestamp": "2025-08-26T02:46:15.143Z"
+        },
+        {
+          "name": "VPN connection info accessible",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.143Z"
+        },
+        {
+          "name": "Profile created",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.178Z"
+        },
+        {
+          "name": "IP consistency validation framework",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.179Z"
+        },
+        {
+          "name": "Profile session maintains identity",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.179Z"
+        },
+        {
+          "name": "Coordinated cleanup",
+          "passed": true,
+          "details": "Managers can cleanup in coordination",
+          "timestamp": "2025-08-26T02:46:15.180Z"
+        },
+        {
+          "name": "IPC handler present: get-config",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.227Z"
+        },
+        {
+          "name": "IPC handler present: update-config",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.227Z"
+        },
+        {
+          "name": "IPC handler present: start-creation",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.228Z"
+        },
+        {
+          "name": "IPC handler present: stop-creation",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.228Z"
+        },
+        {
+          "name": "IPC handler present: get-status",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.228Z"
+        },
+        {
+          "name": "IPC handler present: export-csv",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.228Z"
+        },
+        {
+          "name": "IPC handler present: test-vpn",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.229Z"
+        },
+        {
+          "name": "Consistent success response format",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.229Z"
+        },
+        {
+          "name": "Consistent error response format",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.229Z"
+        },
+        {
+          "name": "Async handler pattern",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.229Z"
+        },
+        {
+          "name": "Proper async/await usage",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.230Z"
+        },
+        {
+          "name": "Error handling in IPC handlers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.230Z"
+        },
+        {
+          "name": "Configuration update flow",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.230Z"
+        },
+        {
+          "name": "Stats integration in IPC",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.230Z"
+        },
+        {
+          "name": "Progress update IPC channel",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.231Z"
+        },
+        {
+          "name": "UI-IPC integration",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.237Z"
+        },
+        {
+          "name": "Gmail Creator engine instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.242Z"
+        },
+        {
+          "name": "Configuration injected",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.242Z"
+        },
+        {
+          "name": "Logger injected",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:15.242Z"
+        },
+        {
+          "name": "Progress monitoring ready",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.600Z"
+        },
+        {
+          "name": "Error handling integrated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.600Z"
+        },
+        {
+          "name": "Component lifecycle coordination",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.601Z"
+        },
+        {
+          "name": "Coordinated cleanup",
+          "passed": true,
+          "details": "All components cleaned up",
+          "timestamp": "2025-08-26T02:46:18.602Z"
+        },
+        {
+          "name": "VPN Manager has config access",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.606Z"
+        },
+        {
+          "name": "Profile Manager has config access",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.606Z"
+        },
+        {
+          "name": "VPN configuration accessible",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.607Z"
+        },
+        {
+          "name": "Target count configuration valid",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.607Z"
+        },
+        {
+          "name": "Environment configuration",
+          "passed": true,
+          "details": "Running in production mode",
+          "timestamp": "2025-08-26T02:46:18.607Z"
+        },
+        {
+          "name": "Configuration valid across all components",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.607Z"
+        },
+        {
+          "name": "Dynamic configuration update",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.609Z"
+        },
+        {
+          "name": "Output directory from config exists",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.625Z"
+        },
+        {
+          "name": "Logger configured from config",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.626Z"
+        },
+        {
+          "name": "VPN error correctly categorized",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.661Z"
+        }
+      ]
+    },
+    "Security & Compliance": {
+      "passed": 507,
+      "failed": 3,
+      "skipped": 0,
+      "errors": [
+        {
+          "component": "Credential Security",
+          "error": "Encryption failed: crypto.createCipher is not a function",
+          "stack": "Error: Encryption failed: crypto.createCipher is not a function\n    at CredentialManager.encrypt (Z:\\ytgm\\src\\managers\\credential-manager.js:66:13)\n    at SecurityTests.testCredentialSecurity (Z:\\ytgm\\tests\\security-tests.js:54:39)\n    at SecurityTests.runAllTests (Z:\\ytgm\\tests\\security-tests.js:28:18)\n    at ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:42)\n    at ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:91:18)",
+          "timestamp": "2025-08-26T02:46:18.664Z"
+        },
+        {
+          "component": "Anti-Detection Measures",
+          "error": "Assertion failed: User agent diversity maintained",
+          "stack": "Error: Assertion failed: User agent diversity maintained\n    at SecurityTests.assert (Z:\\ytgm\\tests\\security-tests.js:228:13)\n    at SecurityTests.testAntiDetectionMeasures (Z:\\ytgm\\tests\\security-tests.js:106:12)\n    at async SecurityTests.runAllTests (Z:\\ytgm\\tests\\security-tests.js:29:7)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:91:7)",
+          "timestamp": "2025-08-26T02:46:18.939Z"
+        }
+      ],
+      "warnings": [],
+      "duration": 499.5580000000009,
+      "tests": [
+        {
+          "name": "Credential Manager instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.664Z"
+        },
+        {
+          "name": "User agent diversity maintained",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.939Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.951Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.951Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.951Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.951Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.952Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.952Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.952Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.952Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.953Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.953Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.953Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.953Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.954Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.954Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.954Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.954Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.954Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.955Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.955Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.956Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.956Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.958Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.958Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.958Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.958Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.958Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.959Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.959Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.959Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.959Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.960Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.960Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.960Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.960Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.961Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.961Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.961Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.961Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.961Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.962Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.962Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.962Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.962Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.962Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.963Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.963Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.963Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.963Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.964Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.964Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.964Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.964Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.965Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.965Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.965Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.965Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.965Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.966Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.966Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.966Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.968Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.968Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.968Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.968Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.969Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.969Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.969Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.969Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.970Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.970Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.970Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.971Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.971Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.971Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.972Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.972Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.972Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.972Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.973Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.973Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.973Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.973Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.974Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.974Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.974Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.974Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.975Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.975Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.975Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.975Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.975Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.975Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.976Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.976Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.976Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.978Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.978Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.978Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.978Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.978Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.979Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.979Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.979Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.979Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.981Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.982Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.985Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.985Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.985Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.985Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.985Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.986Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.986Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.988Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.989Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.989Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.989Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.989Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.989Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.990Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.990Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.990Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.991Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.991Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.991Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.991Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.991Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.992Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.992Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.992Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.992Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.992Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.993Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.993Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.993Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.993Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.993Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.994Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.994Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.994Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.995Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.995Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.996Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.996Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.996Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.996Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.996Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.997Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.997Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.999Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.999Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.999Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:18.999Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.000Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.000Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.000Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.000Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.000Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.001Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.001Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.001Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.001Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.002Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.002Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.002Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.003Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.003Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.003Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.003Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.004Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.004Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.004Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.004Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.005Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.005Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.005Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.005Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.006Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.006Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.006Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.007Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.007Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.009Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.009Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.009Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.009Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.010Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.010Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.010Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.010Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.014Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.014Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.014Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.014Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.015Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.015Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.016Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.016Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.016Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.017Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.017Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.017Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.019Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.019Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.020Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.020Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.020Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.021Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.021Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.021Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.022Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.022Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.022Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.022Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.023Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.023Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.023Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.023Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.024Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.024Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.024Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.024Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.024Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.025Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.025Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.025Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.025Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.026Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.026Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.026Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.026Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.026Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.027Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.027Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.027Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.027Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.027Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.028Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.030Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.030Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.030Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.030Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.031Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.031Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.031Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.032Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.032Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.032Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.033Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.033Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.033Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.033Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.033Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.034Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.034Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.034Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.034Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.035Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.035Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.035Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.036Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.036Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.036Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.037Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.037Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.038Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.040Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.040Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.040Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.041Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.041Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.043Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.046Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.046Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.047Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.047Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.047Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.047Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.048Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.049Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.050Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.050Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.050Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.050Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.050Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.051Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.051Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.051Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.052Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.052Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.053Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.053Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.053Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.054Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.054Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.054Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.055Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.055Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.055Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.055Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.056Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.056Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.056Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.056Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.057Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.057Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.057Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.057Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.058Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.060Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.060Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.060Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.060Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.060Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.061Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.061Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.061Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.061Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.061Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.062Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.062Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.062Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.062Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.063Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.063Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.063Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.063Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.064Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.064Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.064Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.064Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.064Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.065Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.065Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.065Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.065Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.066Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.066Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.066Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.066Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.066Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.067Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.067Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.067Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.067Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.067Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.068Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.068Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.070Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.070Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.070Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.071Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.071Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.071Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.071Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.071Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.072Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.074Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.074Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.077Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.077Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.077Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.077Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.077Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.078Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.078Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.078Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.081Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.081Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.081Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.082Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.082Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.082Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.082Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.082Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.083Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.083Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.083Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.083Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.083Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.084Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.084Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.084Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.084Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.085Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.085Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.085Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.085Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.086Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.086Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.086Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.086Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.086Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.087Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.087Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.087Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.087Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.088Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.088Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.088Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.088Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.088Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.089Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.089Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.089Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.091Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.091Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.091Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.092Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.092Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.092Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.092Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.093Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.093Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.093Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.093Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.093Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.094Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.094Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.094Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.094Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.094Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.095Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.095Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.095Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.095Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.096Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.096Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.096Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.096Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.096Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.096Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.097Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.097Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.097Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.097Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.098Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.098Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.098Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.098Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.098Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.099Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.099Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.099Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.101Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.101Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.101Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.101Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.102Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.102Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.102Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.102Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.102Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.103Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.103Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.103Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.104Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.108Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.108Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.108Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.108Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.108Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.108Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.109Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.109Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.109Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.111Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.111Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.112Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.112Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.112Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.112Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.112Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.112Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.113Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.113Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.113Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.113Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.113Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.114Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.114Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.114Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.114Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.115Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.115Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.115Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.115Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.116Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.116Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.116Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.116Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.116Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.117Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.117Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.117Z"
+        },
+        {
+          "name": "Password meets minimum length",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.117Z"
+        },
+        {
+          "name": "Password contains lowercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.117Z"
+        },
+        {
+          "name": "Password contains uppercase",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.118Z"
+        },
+        {
+          "name": "Password contains numbers",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.118Z"
+        },
+        {
+          "name": "Password contains special characters",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.118Z"
+        },
+        {
+          "name": "All passwords are unique",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.119Z"
+        },
+        {
+          "name": "Test file created",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.144Z"
+        },
+        {
+          "name": "Secure directory exists",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.146Z"
+        },
+        {
+          "name": "Stealth plugin dependency present",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.161Z"
+        },
+        {
+          "name": "Puppeteer-extra dependency present",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.161Z"
+        },
+        {
+          "name": "User agent randomization library present",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.162Z"
+        }
+      ]
+    },
+    "End-to-End Workflows": {
+      "passed": 20,
+      "failed": 1,
+      "skipped": 0,
+      "errors": [
+        {
+          "component": "CSV Export Workflow",
+          "error": "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+          "stack": "Error: EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+          "timestamp": "2025-08-26T02:46:22.477Z"
+        }
+      ],
+      "warnings": [
+        {
+          "component": "Engine initialization",
+          "message": "May require VPN setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible",
+          "timestamp": "2025-08-26T02:46:22.431Z"
+        }
+      ],
+      "duration": 3335.580899999997,
+      "tests": [
+        {
+          "name": "Gmail Creator engine instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:19.168Z"
+        },
+        {
+          "name": "Statistics monitoring available",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.431Z"
+        },
+        {
+          "name": "Cleanup workflow",
+          "passed": true,
+          "details": "Graceful cleanup completed",
+          "timestamp": "2025-08-26T02:46:22.435Z"
+        },
+        {
+          "name": "VPN Manager instantiated",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.440Z"
+        },
+        {
+          "name": "Connection info workflow available",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.440Z"
+        },
+        {
+          "name": "VPN configuration accessible in workflow",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.440Z"
+        },
+        {
+          "name": "NordVPN provider configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.440Z"
+        },
+        {
+          "name": "Configuration passes validation for production",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.483Z"
+        },
+        {
+          "name": "Target count meets production minimum (2000)",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.483Z"
+        },
+        {
+          "name": "Production directory exists: logs",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.484Z"
+        },
+        {
+          "name": "Production directory exists: profiles",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.486Z"
+        },
+        {
+          "name": "Production directory exists: temp",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.488Z"
+        },
+        {
+          "name": "Critical dependency available: electron",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.490Z"
+        },
+        {
+          "name": "Critical dependency available: puppeteer",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.490Z"
+        },
+        {
+          "name": "Critical dependency available: csv-writer",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.490Z"
+        },
+        {
+          "name": "Critical dependency available: winston",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.490Z"
+        },
+        {
+          "name": "Critical dependency available: puppeteer-extra-plugin-stealth",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.491Z"
+        },
+        {
+          "name": "CLI interface available for production",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.492Z"
+        },
+        {
+          "name": "Main application available for production",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.493Z"
+        },
+        {
+          "name": "README documentation available",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.496Z"
+        },
+        {
+          "name": "Usage documentation available",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.499Z"
+        }
+      ]
+    },
+    "User Interface": {
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "errors": [],
+      "warnings": [],
+      "duration": 27.712500000001455,
+      "tests": [
+        {
+          "name": "Main UI HTML file exists",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.503Z"
+        },
+        {
+          "name": "UI JavaScript file exists",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.506Z"
+        },
+        {
+          "name": "Electron BrowserWindow configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.508Z"
+        },
+        {
+          "name": "Web preferences configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.508Z"
+        },
+        {
+          "name": "Node integration configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.511Z"
+        },
+        {
+          "name": "Valid HTML document",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.514Z"
+        },
+        {
+          "name": "HTML head section",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.514Z"
+        },
+        {
+          "name": "HTML body section",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.514Z"
+        },
+        {
+          "name": "Document title present",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.515Z"
+        },
+        {
+          "name": "Interactive elements present",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.517Z"
+        },
+        {
+          "name": "HTML structure validation",
+          "passed": true,
+          "details": "UI file has valid structure",
+          "timestamp": "2025-08-26T02:46:22.517Z"
+        },
+        {
+          "name": "IPC renderer integration",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.523Z"
+        },
+        {
+          "name": "IPC UI integration",
+          "passed": true,
+          "details": "UI can communicate with main process",
+          "timestamp": "2025-08-26T02:46:22.524Z"
+        },
+        {
+          "name": "UI handler available: get-config",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.525Z"
+        },
+        {
+          "name": "UI handler available: start-creation",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.525Z"
+        },
+        {
+          "name": "UI handler available: stop-creation",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.525Z"
+        },
+        {
+          "name": "UI handler available: get-status",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.526Z"
+        },
+        {
+          "name": "Window dimensions configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.528Z"
+        },
+        {
+          "name": "Window title configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.528Z"
+        },
+        {
+          "name": "Development tools configured",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.528Z"
+        },
+        {
+          "name": "Progress reporting to UI",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.528Z"
+        }
+      ]
+    },
+    "Error Handling & Recovery": {
+      "passed": 3,
+      "failed": 4,
+      "skipped": 0,
+      "errors": [
+        {
+          "component": "Error Categorization",
+          "error": "Assertion failed: Browser error correctly categorized",
+          "stack": "Error: Assertion failed: Browser error correctly categorized\n    at ErrorHandlingTests.assert (Z:\\ytgm\\tests\\error-handling-tests.js:230:13)\n    at ErrorHandlingTests.testErrorCategorization (Z:\\ytgm\\tests\\error-handling-tests.js:60:12)\n    at ErrorHandlingTests.runAllTests (Z:\\ytgm\\tests\\error-handling-tests.js:28:18)\n    at ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:42)\n    at ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:98:18)",
+          "timestamp": "2025-08-26T02:46:22.535Z"
+        },
+        {
+          "component": "Recovery Strategies",
+          "error": "errorHandler.getRecoverySuggestion is not a function",
+          "stack": "TypeError: errorHandler.getRecoverySuggestion is not a function\n    at ErrorHandlingTests.testRecoveryStrategies (Z:\\ytgm\\tests\\error-handling-tests.js:101:41)\n    at ErrorHandlingTests.runAllTests (Z:\\ytgm\\tests\\error-handling-tests.js:29:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:98:7)",
+          "timestamp": "2025-08-26T02:46:22.540Z"
+        },
+        {
+          "component": "Circuit Breaker Functionality",
+          "error": "errorHandler.recordError is not a function",
+          "stack": "TypeError: errorHandler.recordError is not a function\n    at ErrorHandlingTests.testCircuitBreakerFunctionality (Z:\\ytgm\\tests\\error-handling-tests.js:139:22)\n    at ErrorHandlingTests.runAllTests (Z:\\ytgm\\tests\\error-handling-tests.js:30:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:98:7)",
+          "timestamp": "2025-08-26T02:46:22.545Z"
+        }
+      ],
+      "warnings": [],
+      "duration": 24.936099999998987,
+      "tests": [
+        {
+          "name": "VPN error correctly categorized",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.534Z"
+        },
+        {
+          "name": "Browser error correctly categorized",
+          "passed": false,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.535Z"
+        },
+        {
+          "name": "Circuit breaker initially closed",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.544Z"
+        },
+        {
+          "name": "VPN manager gracefully handles missing VPN",
+          "passed": true,
+          "details": "",
+          "timestamp": "2025-08-26T02:46:22.549Z"
+        },
+        {
+          "name": "Configuration validation",
+          "passed": true,
+          "details": "Detects invalid configuration",
+          "timestamp": "2025-08-26T02:46:22.550Z"
+        },
+        {
+          "name": "File system error handling",
+          "passed": true,
+          "details": "Gracefully handles file system errors",
+          "timestamp": "2025-08-26T02:46:22.555Z"
+        }
+      ]
+    }
+  },
+  "errors": [
+    {
+      "component": "VPN Manager",
+      "error": "Assertion failed: Method exists: connect",
+      "stack": "Error: Assertion failed: Method exists: connect\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testVPNManager (Z:\\ytgm\\tests\\manager-tests.js:78:14)\n    at ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:36:18)\n    at ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:42)\n    at ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:18)",
+      "timestamp": "2025-08-26T02:46:14.942Z"
+    },
+    {
+      "component": "Profile Manager",
+      "error": "Assertion failed: WebRTC configuration present",
+      "stack": "Error: Assertion failed: WebRTC configuration present\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testProfileManager (Z:\\ytgm\\tests\\manager-tests.js:161:12)\n    at async ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:37:7)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:7)",
+      "timestamp": "2025-08-26T02:46:15.036Z"
+    },
+    {
+      "component": "CSV Exporter",
+      "error": "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+      "stack": "Error: EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+      "timestamp": "2025-08-26T02:46:15.085Z"
+    },
+    {
+      "component": "Credential Manager",
+      "error": "Assertion failed: Method exists: retrieveCredentials",
+      "stack": "Error: Assertion failed: Method exists: retrieveCredentials\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testCredentialManager (Z:\\ytgm\\tests\\manager-tests.js:357:14)\n    at ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:40:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:7)",
+      "timestamp": "2025-08-26T02:46:15.089Z"
+    },
+    {
+      "component": "Progress Monitor",
+      "error": "Assertion failed: Percentage calculated correctly (2/100)",
+      "stack": "Error: Assertion failed: Percentage calculated correctly (2/100)\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testProgressMonitor (Z:\\ytgm\\tests\\manager-tests.js:441:12)\n    at ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:41:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:7)",
+      "timestamp": "2025-08-26T02:46:15.098Z"
+    },
+    {
+      "component": "Error Handler",
+      "error": "Assertion failed: Browser error categorized correctly",
+      "stack": "Error: Assertion failed: Browser error categorized correctly\n    at ManagerTests.assert (Z:\\ytgm\\tests\\manager-tests.js:541:13)\n    at ManagerTests.testErrorHandler (Z:\\ytgm\\tests\\manager-tests.js:490:12)\n    at ManagerTests.runAllTests (Z:\\ytgm\\tests\\manager-tests.js:42:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:84:7)",
+      "timestamp": "2025-08-26T02:46:15.106Z"
+    },
+    {
+      "component": "File System Integration",
+      "error": "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+      "stack": "Error: EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+      "timestamp": "2025-08-26T02:46:15.225Z"
+    },
+    {
+      "component": "IPC Communication",
+      "error": "Assertion failed: UI-IPC integration",
+      "stack": "Error: Assertion failed: UI-IPC integration\n    at IntegrationTests.assert (Z:\\ytgm\\tests\\integration-tests.js:528:13)\n    at IntegrationTests.testIPCCommunication (Z:\\ytgm\\tests\\integration-tests.js:250:14)\n    at async IntegrationTests.runAllTests (Z:\\ytgm\\tests\\integration-tests.js:36:7)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:85:7)",
+      "timestamp": "2025-08-26T02:46:15.238Z"
+    },
+    {
+      "component": "Configuration Integration",
+      "error": "Assertion failed: Logger configured from config",
+      "stack": "Error: Assertion failed: Logger configured from config\n    at IntegrationTests.assert (Z:\\ytgm\\tests\\integration-tests.js:528:13)\n    at IntegrationTests.testConfigurationIntegration (Z:\\ytgm\\tests\\integration-tests.js:370:12)\n    at async IntegrationTests.runAllTests (Z:\\ytgm\\tests\\integration-tests.js:38:7)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:85:7)",
+      "timestamp": "2025-08-26T02:46:18.626Z"
+    },
+    {
+      "component": "Data Flow Integration",
+      "error": "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+      "stack": "Error: EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+      "timestamp": "2025-08-26T02:46:18.657Z"
+    },
+    {
+      "component": "Error Propagation",
+      "error": "Assertion failed: VPN error correctly categorized",
+      "stack": "Error: Assertion failed: VPN error correctly categorized\n    at IntegrationTests.assert (Z:\\ytgm\\tests\\integration-tests.js:528:13)\n    at IntegrationTests.testErrorPropagation (Z:\\ytgm\\tests\\integration-tests.js:467:12)\n    at IntegrationTests.runAllTests (Z:\\ytgm\\tests\\integration-tests.js:40:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:85:7)",
+      "timestamp": "2025-08-26T02:46:18.661Z"
+    },
+    {
+      "component": "Credential Security",
+      "error": "Encryption failed: crypto.createCipher is not a function",
+      "stack": "Error: Encryption failed: crypto.createCipher is not a function\n    at CredentialManager.encrypt (Z:\\ytgm\\src\\managers\\credential-manager.js:66:13)\n    at SecurityTests.testCredentialSecurity (Z:\\ytgm\\tests\\security-tests.js:54:39)\n    at SecurityTests.runAllTests (Z:\\ytgm\\tests\\security-tests.js:28:18)\n    at ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:42)\n    at ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:91:18)",
+      "timestamp": "2025-08-26T02:46:18.664Z"
+    },
+    {
+      "component": "Anti-Detection Measures",
+      "error": "Assertion failed: User agent diversity maintained",
+      "stack": "Error: Assertion failed: User agent diversity maintained\n    at SecurityTests.assert (Z:\\ytgm\\tests\\security-tests.js:228:13)\n    at SecurityTests.testAntiDetectionMeasures (Z:\\ytgm\\tests\\security-tests.js:106:12)\n    at async SecurityTests.runAllTests (Z:\\ytgm\\tests\\security-tests.js:29:7)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:91:7)",
+      "timestamp": "2025-08-26T02:46:18.939Z"
+    },
+    {
+      "component": "CSV Export Workflow",
+      "error": "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+      "stack": "Error: EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+      "timestamp": "2025-08-26T02:46:22.477Z"
+    },
+    {
+      "component": "Error Categorization",
+      "error": "Assertion failed: Browser error correctly categorized",
+      "stack": "Error: Assertion failed: Browser error correctly categorized\n    at ErrorHandlingTests.assert (Z:\\ytgm\\tests\\error-handling-tests.js:230:13)\n    at ErrorHandlingTests.testErrorCategorization (Z:\\ytgm\\tests\\error-handling-tests.js:60:12)\n    at ErrorHandlingTests.runAllTests (Z:\\ytgm\\tests\\error-handling-tests.js:28:18)\n    at ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:42)\n    at ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:98:18)",
+      "timestamp": "2025-08-26T02:46:22.535Z"
+    },
+    {
+      "component": "Recovery Strategies",
+      "error": "errorHandler.getRecoverySuggestion is not a function",
+      "stack": "TypeError: errorHandler.getRecoverySuggestion is not a function\n    at ErrorHandlingTests.testRecoveryStrategies (Z:\\ytgm\\tests\\error-handling-tests.js:101:41)\n    at ErrorHandlingTests.runAllTests (Z:\\ytgm\\tests\\error-handling-tests.js:29:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:98:7)",
+      "timestamp": "2025-08-26T02:46:22.540Z"
+    },
+    {
+      "component": "Circuit Breaker Functionality",
+      "error": "errorHandler.recordError is not a function",
+      "stack": "TypeError: errorHandler.recordError is not a function\n    at ErrorHandlingTests.testCircuitBreakerFunctionality (Z:\\ytgm\\tests\\error-handling-tests.js:139:22)\n    at ErrorHandlingTests.runAllTests (Z:\\ytgm\\tests\\error-handling-tests.js:30:18)\n    at async ApplicationVerificationSuite.runTestCategory (Z:\\ytgm\\test-app-verification.js:140:23)\n    at async ApplicationVerificationSuite.runFullVerification (Z:\\ytgm\\test-app-verification.js:98:7)",
+      "timestamp": "2025-08-26T02:46:22.545Z"
+    }
+  ],
+  "warnings": [
+    {
+      "component": "Engine initialization",
+      "message": "May require VPN setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible",
+      "timestamp": "2025-08-26T02:46:14.868Z"
+    },
+    {
+      "component": "Geographic alignment",
+      "message": "VPN location data not available for alignment test",
+      "timestamp": "2025-08-26T02:46:15.179Z"
+    },
+    {
+      "component": "Engine initialization",
+      "message": "May require full setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible",
+      "timestamp": "2025-08-26T02:46:18.599Z"
+    },
+    {
+      "component": "Engine initialization",
+      "message": "May require VPN setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible",
+      "timestamp": "2025-08-26T02:46:22.431Z"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Core Engine",
+      "priority": "MEDIUM",
+      "message": "Address 1 warnings in Core Engine",
+      "details": [
+        "May require VPN setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible"
+      ]
+    },
+    {
+      "category": "Manager Components",
+      "priority": "HIGH",
+      "message": "Fix 11 failing tests in Manager Components",
+      "details": [
+        "Assertion failed: Method exists: connect",
+        "Assertion failed: WebRTC configuration present",
+        "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+        "Assertion failed: Method exists: retrieveCredentials",
+        "Assertion failed: Percentage calculated correctly (2/100)",
+        "Assertion failed: Browser error categorized correctly"
+      ]
+    },
+    {
+      "category": "Integration",
+      "priority": "HIGH",
+      "message": "Fix 8 failing tests in Integration",
+      "details": [
+        "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+        "Assertion failed: UI-IPC integration",
+        "Assertion failed: Logger configured from config",
+        "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'",
+        "Assertion failed: VPN error correctly categorized"
+      ]
+    },
+    {
+      "category": "Integration",
+      "priority": "MEDIUM",
+      "message": "Address 2 warnings in Integration",
+      "details": [
+        "VPN location data not available for alignment test",
+        "May require full setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible"
+      ]
+    },
+    {
+      "category": "Security & Compliance",
+      "priority": "HIGH",
+      "message": "Fix 3 failing tests in Security & Compliance",
+      "details": [
+        "Encryption failed: crypto.createCipher is not a function",
+        "Assertion failed: User agent diversity maintained"
+      ]
+    },
+    {
+      "category": "End-to-End Workflows",
+      "priority": "HIGH",
+      "message": "Fix 1 failing tests in End-to-End Workflows",
+      "details": [
+        "EISDIR: illegal operation on a directory, open 'Z:\\ytgm\\accounts.csv'"
+      ]
+    },
+    {
+      "category": "End-to-End Workflows",
+      "priority": "MEDIUM",
+      "message": "Address 1 warnings in End-to-End Workflows",
+      "details": [
+        "May require VPN setup: Failed to prepare NordVPN: Installation completed but NordVPN CLI is not accessible"
+      ]
+    },
+    {
+      "category": "Error Handling & Recovery",
+      "priority": "HIGH",
+      "message": "Fix 4 failing tests in Error Handling & Recovery",
+      "details": [
+        "Assertion failed: Browser error correctly categorized",
+        "errorHandler.getRecoverySuggestion is not a function",
+        "errorHandler.recordError is not a function"
+      ]
+    }
+  ],
+  "nextSteps": [
+    "⚠️  Fix failing tests before production deployment",
+    "🔧 Address high-priority recommendations",
+    "🧪 Re-run verification after fixes",
+    "📚 Review USAGE.md for deployment instructions",
+    "🔐 Ensure VPN credentials are properly configured",
+    "💾 Setup regular backups of generated accounts"
+  ]
+}
